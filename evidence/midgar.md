@@ -1,23 +1,23 @@
-# Midgar — configuration preservation and recovery assurance
+# Midgar — protecting and recovering configuration
 
 **Evidence class:** Reconstruction of operational evidence, 2026-09-11 and 2026-11-26–27.  
-**Status:** Archive integrity and scoped observation verified historically; isolated restoration not demonstrated.
+**Status:** The archive and restricted read-only access were verified at the time. An isolated restore still needs testing.
 
 ## Configuration recovery
 
-The OPNsense backup process was examined after a storage rebuild. A configured backup workflow was not equivalent to a usable remote backup. The dated record describes controlled repair of the preservation workflow, verification of encrypted capture, and restrictions on the service identity.
+After a storage rebuild, the OPNsense backup process needed attention. Having a backup job configured did not mean there was a usable copy elsewhere. The September record documents repair of the backup workflow, encrypted export and restrictions on the account responsible for the backup.
 
-Validation compared ciphertext integrity across independent copies, checked that the stored export was encrypted, and reproduced the source revision's digest after decryption. The resulting archive was verified outside the source appliance. No isolated appliance restoration was recorded.
+Integrity checks compared the encrypted copies. Decrypting the archive produced the same digest as the original configuration revision, and a copy was verified outside the appliance itself. That's evidence that the archive was preserved correctly, not that it has been restored to another appliance.
 
-## Scope control
+## Testing restricted access
 
-A later checkpoint documented a separately scoped read-only appliance observer. Approved observations succeeded and unauthorized requests were denied during that qualification. These findings do not establish unrestricted administrative access, broad firewall coverage, or successful rollback/reboot testing.
+A November checkpoint recorded tests of a separate read-only observer. It could perform approved observations, and requests outside its permissions were denied. Those tests don't establish unrestricted administrative access, full firewall coverage, or what happens during a rollback or reboot.
 
-## Transferable procedure — planned acceptance
+## How to verify the next step — planned
 
-- Establish independently verified recovery access and preserve a known-good configuration before changing policy.
-- Confirm backup completion with artifact integrity and approved custody checks, not merely a scheduled-job definition.
-- Test allowed and denied operations under a dedicated identity in an isolated environment.
-- Restore a compatible disposable appliance, verify intended behavior against synthetic test cases, and record rollback and acceptance before promotion.
+- Check that recovery access works independently, and save a known-good configuration before changing policy.
+- Check the actual backup file, its integrity and its approved storage location instead of relying on the job definition.
+- Test both permitted and denied operations with a dedicated identity in an isolated environment.
+- Restore onto a compatible disposable appliance, test its behavior with synthetic data, and record rollback and acceptance results before promoting it.
 
-The evidence supports network operations, configuration protection and permission testing. A distinct VLAN-management-access recovery narrative is not supported by the reviewed records; it requires its own dated evidence. Exact appliance settings, network design, identity details and recovery artifacts are intentionally withheld.
+The reviewed records support configuration protection, network operations and permission testing. A separate incident involving recovery of VLAN management access needs its own dated evidence before it can be described here. Exact settings, network design, identities and recovery artifacts are kept private.

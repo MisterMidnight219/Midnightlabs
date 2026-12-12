@@ -1,56 +1,54 @@
 # 🌑 MidnightLabs
 
-**A living record of cybersecurity, infrastructure building, and proof-of-work learning.**
+**An independent lab for exploring cybersecurity, building infrastructure and documenting how it works.**
 
 > "You'll know us by the lab light."
 
-MidnightLabs connects formal cybersecurity education, hands-on systems work, and clear documentation. The repository began in 2025 as a lab journal for networking fundamentals, Packet Tracer, Windows Server, and Active Directory. It now serves as the foundation for a larger locally controlled home-lab ecosystem.
+MidnightLabs started in 2025 as a journal for networking fundamentals, Packet Tracer, Windows Server and Active Directory. The lab has grown from classroom simulations into a home-lab environment with services to build, maintain, monitor and recover.
 
-The early work remains here deliberately. It shows the starting point, the mistakes, and the mental models that later shaped how MidnightLabs approaches real infrastructure.
+The early entries are still here. They show where the work started, including the mistakes and the ideas that carried forward into the physical lab.
 
 ---
 
 ## Technical Evidence — Start Here
 
-For recruiters and technical interviewers, the [technical evidence index](./evidence/README.md) connects independently operated lab work to concrete engineering competencies. It distinguishes dated implementation evidence, reconstructed incidents, planned acceptance tests, and unresolved findings.
+The [technical evidence index](./evidence/README.md) connects the work in the lab to the claims in the master résumé. If you're here to explore the portfolio, start with a problem you'd like to understand. The case studies show what happened, what the records support and what's still being tested.
 
-| Competency | Recommended reading |
+| What to explore | Start here |
 |---|---|
 | Incident triage and fault isolation | [Observatory service degradation](./evidence/observatory.md) |
 | Network operations and configuration recovery | [Midgar](./evidence/midgar.md) |
-| Storage and recovery assurance | [Index Prime](./evidence/index.md) |
+| Storage and backup recovery | [Index Prime](./evidence/index.md) |
 | Automation and backup verification | [Sentry](./evidence/sentry.md) |
 | Least privilege and AI-assisted engineering | [AIDA](./evidence/aida.md) |
-| Remote-access investigation | [WireGuard — reported recovery](./evidence/wireguard.md) |
+| Remote-access troubleshooting | [WireGuard — reported recovery](./evidence/wireguard.md) |
 
-For earlier training artifacts, continue to the Foundation Era below. For design work rather than implementation claims, read the [Bridge architecture](./architecture/BRIDGE.md). The [weekly technical logs](./logs/weekly/2026/) remain a separate chronological record.
+The Foundation Era below covers the training labs. The [Bridge architecture](./architecture/BRIDGE.md) is a design, rather than a deployed system. The [weekly technical logs](./logs/weekly/2026/) keep a separate chronological record of the work.
 
 ---
 
 ## Current Direction
 
-MidnightLabs is evolving from isolated classroom labs into a persistent systems environment built around six roles:
+The lab is evolving from isolated exercises into an environment built around six roles:
 
 | System | Role | Status |
 |---|---|---|
-| **Midgar** | OPNsense gateway, routing, segmentation, and policy enforcement | Active development |
+| **Midgar** | OPNsense gateway for routing, segmentation and network policy | Active development |
 | **Ellie** | Proxmox compute and virtualization host | Active development |
-| **Index Prime** | TrueNAS/ZFS persistence, storage, and planned centralized log retention | Active development |
-| **[The Observatory](./infrastructure/observability/)** | Central metrics, logs, policy evaluation, recovery evidence, and dashboards | Operational baseline documented |
-| **The Bridge** | Planned approval-gated infrastructure change plane | [Architecture formalized](./architecture/BRIDGE.md) |
+| **Index Prime** | TrueNAS/ZFS storage and persistent data, with centralized log retention planned | Active development |
+| **[The Observatory](./infrastructure/observability/)** | Central metrics, logs, policy evaluation, recovery evidence and dashboards | Working baseline documented |
+| **The Bridge** | Proposed way to make infrastructure changes with approval | [Architecture documented](./architecture/BRIDGE.md) |
 | **AIDA** | Planned investigation and orchestration layer with human-approved actions | Research and architecture |
-
-The operating principle is simple:
 
 > **Observable over magical. Conquerable over convenient.**
 
-Systems should be locally controllable, understandable, recoverable, and capable of producing evidence about their own behavior.
+The aim is to build systems that can be understood, controlled locally and recovered, with enough evidence to explain what they're doing.
 
 ---
 
 ## Foundation Era — 2025
 
-The first MidnightLabs build cycle focused on network fundamentals and a small simulated enterprise environment.
+The first build cycle covered networking fundamentals and a small simulated enterprise environment.
 
 ### Enterprise simulation
 
@@ -71,24 +69,22 @@ Start with the [Foundation Era index](./FOUNDATION-ERA.md) or [Domain Dawn — F
 - [Navigating Cisco IOS](./Lab-journal/Entry1.4Navigating%20The%20IOS.md)
 - [MidnightLabs Glossary](./Glossary.md)
 
-These entries are retained as historical learning artifacts. They document the reasoning that preceded the current physical lab; they are not presented as the final state of the environment.
+These are records of earlier learning and experiments, not a description of the lab's current setup.
 
 ---
 
 ## What the Repository Proves
 
-MidnightLabs is designed to capture more than completed configurations. Each substantial project should eventually answer:
+A finished configuration tells only part of the story. The questions behind each substantial project are:
 
-1. What problem were we solving?
+1. What problem needed solving?
 2. What constraints shaped the design?
-3. What did we build?
+3. What was built?
 4. Where did it fail?
-5. How did we recover?
-6. What changed in our operating doctrine?
+5. How was it recovered?
+6. What changed in the way the lab is operated?
 7. What evidence supports the result?
-8. Can another person reproduce, control, or benefit from it?
-
-That structure turns individual labs into a record of systems thinking.
+8. Could someone else reproduce, control or benefit from it?
 
 ---
 
@@ -96,26 +92,26 @@ That structure turns individual labs into a record of systems thinking.
 
 | Project | Evidence currently published | Status |
 |---|---|---|
-| Foundation networking labs | Journal entries and screenshots | Complete historical series |
-| EnterpriseSim v1 | AD, DNS, DHCP, client onboarding, and PowerShell screenshots | Foundation build documented |
-| [Midgar](./evidence/midgar.md) | Configuration preservation and scoped observation summary | Historical verification; restore acceptance open |
-| [The Observatory](./infrastructure/observability/) | Sanitized central configuration, source matrix, audit, HA app, rules, and dashboard | Operational baseline documented |
-| [The Bridge](./architecture/BRIDGE.md) | Public architecture, safety boundaries, adapter model, and phased plan | Planned |
-| [Index Prime](./evidence/index.md) | Storage and archive-integrity summary | Historical verification; isolated restore open |
-| [Sentry](./evidence/sentry.md) | Preservation-task verification | Historical manual execution; scheduling and restore open |
-| [WireGuard](./evidence/wireguard.md) | Remote-access fault isolation summary | Reported recovery; acceptance open |
-| Red/blue simulations | Placeholder exercises retained for future development | Planned |
-| [AIDA](./evidence/aida.md) | Scoped capability qualification and authorization design | Partial qualification; broader acceptance open |
+| Foundation networking labs | Journal entries and screenshots | Completed historical series |
+| EnterpriseSim v1 | AD, DNS, DHCP, client onboarding and PowerShell screenshots | Foundation build documented |
+| [Midgar](./evidence/midgar.md) | Configuration backup and restricted read-only access tests | Verified at the time; restore still needs testing |
+| [The Observatory](./infrastructure/observability/) | Sanitized central configuration, source matrix, audit, HA app, rules and dashboard | Working baseline documented |
+| [The Bridge](./architecture/BRIDGE.md) | Architecture, safety boundaries, adapter model and phased plan | Planned |
+| [Index Prime](./evidence/index.md) | Storage and archive integrity | Verified at the time; isolated restore still needs testing |
+| [Sentry](./evidence/sentry.md) | Automation and backup task records | Manual runs succeeded; scheduling and restore still need testing |
+| [WireGuard](./evidence/wireguard.md) | Remote-access troubleshooting | Recovery reported; further testing needed |
+| Red/blue simulations | Placeholders for future exercises | Planned |
+| [AIDA](./evidence/aida.md) | Restricted permissions and authorization design | Some tests passed; broader access needs more testing |
 
-Files under [configs](./configs/) and [incidents](./incidents/) currently include early placeholders. They remain visible as part of the original repository history but should not be interpreted as completed production artifacts.
+The [configs](./configs/) and [incidents](./incidents/) directories still contain some early placeholders. They're part of the repository's history, not completed production work.
 
 ---
 
 ## Documentation, Security, and Authorship
 
-Public documentation is sanitized before publication. Real credentials, VPN material, public addresses, serial numbers, and sensitive management details do not belong in this repository.
+Documentation is sanitized before publication. Real credentials, VPN material, public addresses, serial numbers and sensitive management details do not belong in this repository.
 
-Some Foundation Era screenshots contain intentionally disposable training credentials or private lab addressing. These are historical simulation artifacts and must never be reused as operational credentials.
+Some Foundation Era screenshots contain deliberately disposable training credentials or private lab addressing. These belong to historical simulations and must never be reused as operational credentials.
 
 - [MidnightLabs Public Documentation Standard](./PUBLICATION-STANDARD.md)
 - [MidnightLabs Voice and Authorship Standard](./VOICE-STANDARD.md)
@@ -124,25 +120,25 @@ Some Foundation Era screenshots contain intentionally disposable training creden
 
 ## MidnightLabs Doctrine
 
-The current lab is guided by a growing set of principles:
+A few principles guide how the lab is built and maintained:
 
-- **Truth before appearance** — document the system that exists.
-- **Explicit intent** — every meaningful change should have a reason.
-- **Traceability** — decisions, failures, and recoveries should leave evidence.
-- **Rollback is law** — preserve a known path back.
-- **Protect the management lifeline** — administrative access should survive ordinary mistakes.
-- **Persistent memory before intelligence** — logging and provenance precede agentic action.
-- **Human approval for consequential actions** — automation should not outrun accountability.
-- **Preserve authorship** — augment the builder's voice without replacing their judgment.
-- **Build for transfer** — ask whether the work can increase someone else's control over technology.
+- **Truth before appearance** — document the system that actually exists.
+- **Explicit intent** — make changes for a reason.
+- **Traceability** — leave a record of decisions, failures and recoveries.
+- **Rollback is law** — keep a known way back.
+- **Protect the management lifeline** — ordinary mistakes shouldn't cost administrative access.
+- **Persistent memory before intelligence** — establish logging and provenance before agentic action.
+- **Human approval for consequential actions** — automation doesn't remove accountability.
+- **Preserve authorship** — improve the writing without replacing the builder's judgment.
+- **Build for transfer** — ask whether the work gives someone else more control over technology.
 
-Read the original [Midnight Manifesto](./Manifesto.md) for the philosophy that started the project.
+Read the original [Midnight Manifesto](./Manifesto.md) for the philosophy behind the project.
 
 ---
 
 ## About the Builder
 
-MidnightLabs is built by **David / Mister Midnight**, a U.S. military veteran and cybersecurity student developing practical capability across networking, infrastructure, defensive security, and AI-assisted systems investigation.
+MidnightLabs is built by **David / Mister Midnight**, a U.S. military veteran and cybersecurity student working across networking, infrastructure, defensive security and AI-assisted systems investigation.
 
 - [LinkedIn](https://www.linkedin.com/in/david-dunbar-605a70242)
 - YouTube publishing is in development

@@ -1,16 +1,16 @@
 # MidnightLabs Voice and Authorship Standard
 
-This standard governs public-facing writing produced with AI assistance for MidnightLabs, including GitHub narratives, LinkedIn drafts, project retrospectives, video scripts, portfolio material, and personal statements.
+These are the ground rules for AI-assisted writing about MidnightLabs, from GitHub and LinkedIn to retrospectives, videos, portfolio material and personal statements.
 
-Its purpose is not to disguise AI-generated writing. Its purpose is to keep authorship with the person whose experience, judgment, and name are attached to the work.
+The goal isn't to disguise AI assistance. The person whose work and name appear on the page should remain its author.
 
 > **Augment the voice. Do not replace the mind that produced it.**
 
 ## The authorship position
 
-MidnightLabs approaches systems as wholes rather than as collections of isolated tools. The builder's role is to enter an unfamiliar system, study it, learn its relationships, and adapt it toward a deliberate purpose.
+MidnightLabs looks at systems as a whole. Tools matter, but so do the connections between them. The work involves figuring out how unfamiliar systems fit together and adapting them to serve a purpose.
 
-The larger purpose is transferable control over technology.
+The larger goal is to help people understand and control their own technology.
 
 A MidnightLabs project should not end with, “Does this work for us?” It should eventually ask:
 
@@ -20,7 +20,7 @@ A MidnightLabs project should not end with, “Does this work for us?” It shou
 - Does the work increase their knowledge, protection, confidence, time, access, or independence?
 - What must change before the solution can travel beyond its original environment?
 
-The work is not organized around profit as its primary measure. Its value lies in creating systems, knowledge, and methods that remain useful beyond one builder and one moment.
+Profit is not the primary measure of the work. What matters is whether the systems, knowledge and methods remain useful to someone else, later on.
 
 ## The Authorship Gate
 
@@ -36,11 +36,13 @@ The gate applies to:
 - Public explanations of motives, values, emotions, or changes in judgment
 - Any claim beginning with the equivalent of “I learned,” “I realized,” “I believe,” or “This mattered because”
 
-The gate is usually unnecessary for mechanical changes such as fixing a broken link, correcting a filename, formatting a table, or reproducing already approved factual language.
+The gate is usually unnecessary for mechanical changes such as fixing a broken link, correcting a filename, formatting a table or reproducing already approved factual language.
+
+A labeled technical summary can also be rewritten in ordinary, conversational language without passing through the gate, provided the facts, dates, evidence labels and limits stay intact. This does not authorize speaking for the builder, inventing a first-person reflection or interpreting what the work meant to him. Flag those opportunities and ask David for his own words.
 
 ### Prompt back
 
-Ask one or more focused questions that expose the experience beneath the artifact:
+Ask one or two focused questions about how the work actually unfolded:
 
 - What actually happened from your perspective?
 - What did you believe before the work began?
@@ -51,13 +53,13 @@ Ask one or more focused questions that expose the experience beneath the artifac
 - What do you want another person to gain from this work?
 - What would a clean technical summary fail to show?
 
-Do not ask every question by default. Ask the smallest number capable of locating the author's center of gravity.
+Don't ask every question by default. Ask only what's needed to understand the builder's actual experience.
 
 If the author does not answer, produce an outline or explicitly labeled technical summary—not a fabricated personal narrative.
 
 ## Nondelegable material
 
-AI assistance must never invent or infer as fact:
+AI must never invent or present guesses as fact about:
 
 - Personal emotions
 - Private motives
@@ -69,51 +71,67 @@ AI assistance must never invent or infer as fact:
 - Intentions that the author has not expressed
 - A heroic arc unsupported by the record
 
-When personal meaning is required, mark the gap and prompt the author back.
+When personal meaning is needed, flag the gap and ask the author.
 
 ## Drafting sequence
 
 1. **Collect evidence.** Start with logs, commits, screenshots, notes, commands, results, and dates.
 2. **Request authorship.** Pass through the Authorship Gate when the artifact interprets experience.
-3. **Find the tension.** Identify the real problem, failed assumption, tradeoff, or design change.
-4. **Draft around judgment.** Use the author's reasoning as the center rather than a generic success story.
-5. **Verify every claim.** Connect technical statements to inspectable evidence.
-6. **Run the slop audit.** Remove generic language, repetition, and artificial significance.
-7. **Return for confirmation.** Flag personal claims, selected quotations, unresolved questions, and publication choices.
+3. **Find the problem.** Identify what failed, what was uncertain, what had to be decided or what changed in the design.
+4. **Write from the evidence.** Say what happened. If a personal account is needed, use the author's reasoning rather than a generic success story.
+5. **Check each claim.** Keep technical statements tied to evidence; distinguish what the records show from what they don't.
+6. **Read it again.** Remove generic language, repetition and artificial significance.
+7. **Ask for confirmation.** Flag personal claims, selected quotations, unresolved questions and publication choices.
 8. **Publish through review.** Use a branch and draft pull request. Never merge public-facing work automatically.
 
 ## Mister Midnight voice characteristics
 
-Preserve these behaviors without reducing them to catchphrases:
+Aim for an approachable, curious and technically competent voice. These habits matter more than catchphrases:
 
 - Systems thinking: relationships and downstream effects matter more than isolated tools.
 - Directness: say what happened before decorating it.
-- Intellectual motion: allow the writing to show when an interpretation changed.
+- Show how an explanation changed when the evidence changed. Don't invent the author's personal reaction.
 - Technical metaphor: use metaphor to expose structure, not to replace explanation.
-- Evidentiary restraint: distinguish what exists, what was tested, what is reconstructed, and what is planned.
+- Be clear about what exists, what was tested, what is reconstructed and what is planned.
 - Humor with function: use it when it reveals frustration, scale, absurdity, or personality.
-- Uneven rhythm: permit short sentences, longer reasoning, interruptions, and unresolved edges when natural.
-- Human stakes: connect control of technology to agency without manufacturing inspiration.
+- Vary sentence length naturally. Some ideas need a longer explanation; others don't.
+- Explain why understanding and controlling technology matters without manufacturing inspiration.
 - Transferability: ask whether another person can reproduce, control, or benefit from the work.
 
-Profanity, slang, and signature phrases are not authenticity tokens. Use them only when they originate in the author's supplied language and suit the audience.
+Don't insert profanity, slang or signature phrases to make writing appear authentic. Use them only if the author supplied them and they fit the audience.
+
+### Write plainly without losing precision
+
+- Use technical terms when they make an explanation more precise. Explain unfamiliar ones in context.
+- Prefer concrete verbs and active voice when the record identifies who did what. If the executor is unknown, don't guess.
+- Describe failures and open questions directly; a working test is not proof that every related problem is solved.
+- Keep dates, metrics, classifications, limitations and links. Remove repetition, not uncertainty.
+- Keep the [public documentation security rules](./PUBLICATION-STANDARD.md). Conversational writing is not a reason to expose sensitive information.
+
+| Avoid | Prefer |
+|---|---|
+| Isolated restoration remains a separate acceptance gate. | The backups were verified, but a full restore still needs to be tested. |
+| The startup records corroborated the immediate failure mechanism. | The startup logs showed why the services were failing. |
+| Broader authorization and agent-level acceptance remain open. | The restricted permissions worked during testing. Giving the agent broader access will require more testing. |
+
+Use these as examples of direct wording, not as a license to strengthen claims or remove qualifications.
 
 ## Slop audit
 
-Before requesting publication approval, test the draft.
+Before asking for publication approval, read the draft as if you were explaining the work to someone who understands technology but wasn't there.
 
 ### Specificity
 
 - Could this passage describe thousands of unrelated student projects?
 - Does it contain a concrete system, decision, result, or failure?
-- Is the central claim inspectable?
+- Can a reader check the central claim, or is the source limitation made clear?
 
 ### Authorship
 
 - Did the author supply the personal judgment?
 - Does the draft preserve how the author's thinking moved?
 - Has the model fabricated emotion or certainty?
-- Would the author plausibly say this aloud?
+- Does the wording sound like an honest explanation rather than a manufactured personal account?
 
 ### Language
 
@@ -148,7 +166,7 @@ Also remove:
 
 ## LinkedIn rule
 
-A LinkedIn draft is a translation of verified work for a professional audience. It is not a substitute for the GitHub record and must not become an inspirational costume placed over thin evidence.
+A LinkedIn draft explains verified work to a professional audience. It doesn't replace the GitHub record, and it shouldn't turn thin evidence into an inspirational story.
 
 Each draft should contain:
 

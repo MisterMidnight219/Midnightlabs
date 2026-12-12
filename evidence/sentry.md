@@ -1,22 +1,24 @@
-# Sentry — preservation automation
+# Sentry — automating backups
 
 **Evidence class:** Reconstruction of operational evidence, 2026-11-30.  
-**Status:** Successful recorded manual tasks; automation scheduling, retention and isolated restoration remain separate acceptance gates.
+**Status:** Recorded manual tasks succeeded. Scheduling, retention and an isolated restore still need testing.
 
-The Sentry preservation review compared deployed automation metadata, Ansible/Semaphore task records, and archive metadata from separate observations. Recorded tasks successfully collected and verified network configuration artifacts; another successful task verified an existing encrypted archive and avoided duplicate publication. Recorded guest-backup tasks also succeeded. Earlier failures remain in the operational record rather than being overwritten by later successes.
+The November review checked the deployed automation, Ansible/Semaphore task records and archive metadata from separate observations. Several tasks successfully collected and verified network configuration backups. Another found an encrypted archive that already existed, verified it and skipped publishing a duplicate. Guest-backup tasks also completed successfully.
 
-## What this demonstrates
+The records still include earlier failures. A later successful run doesn't erase them, and a successful task isn't the same as knowing that the archive can restore the service.
 
-- Configuration preservation can be automated without embedding recovery artifacts in the repository.
-- Task status, artifact integrity and independent recovery are distinct proof points.
-- Duplicate detection is useful only when the existing artifact's integrity is checked.
-- Read-only archive discovery does not prove that a fresh export was produced.
+## What can be verified
 
-## Transferable verification checklist — planned
+- Configuration backups can be automated without storing the sensitive files in Git.
+- A completed task and an intact archive are separate checks from a working restore.
+- Skipping a duplicate is useful only if the existing file has been checked.
+- Finding an archive with read-only access doesn't prove that a new backup was taken.
 
-1. Establish authorized scope, expected artifacts and independent recovery requirements.
-2. Execute an approved collection against synthetic or recoverable data; record results and integrity without publishing raw logs.
-3. Verify repeat execution, stale or missing artifact behavior, custody, retention and scheduler behavior.
-4. Perform an approved isolated restore and validate recovered functionality.
+## What to test next — planned
 
-The November preservation record establishes dated task results, not validated unattended operation or full restore coverage. For storage and archive-integrity context see [Index Prime](index.md). No operational automation identities, access mechanisms, schedules, destinations, task IDs or archive contents are published.
+1. Agree on the scope, expected files and independent recovery requirements.
+2. Run an approved collection against synthetic or recoverable data. Record the result and check its integrity without publishing raw logs.
+3. Check repeat runs, stale or missing files, custody, retention and whether the scheduler works.
+4. Restore in an approved, isolated environment and check that the recovered system actually works.
+
+The November records establish successful manual runs, not dependable unattended operation or complete restore coverage. See [Index Prime](index.md) for the storage and archive integrity work. Automation identities, access mechanisms, schedules, destinations, task IDs and archive contents stay private.
