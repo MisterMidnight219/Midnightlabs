@@ -10,6 +10,23 @@ The early work remains here deliberately. It shows the starting point, the mista
 
 ---
 
+## Technical Evidence — Start Here
+
+For recruiters and technical interviewers, the [technical evidence index](./evidence/README.md) connects independently operated lab work to concrete engineering competencies. It distinguishes dated implementation evidence, reconstructed incidents, planned acceptance tests, and unresolved findings.
+
+| Competency | Recommended reading |
+|---|---|
+| Incident triage and fault isolation | [Observatory service degradation](./evidence/observatory.md) |
+| Network operations and configuration recovery | [Midgar](./evidence/midgar.md) |
+| Storage and recovery assurance | [Index Prime](./evidence/index.md) |
+| Automation and backup verification | [Sentry](./evidence/sentry.md) |
+| Least privilege and AI-assisted engineering | [AIDA](./evidence/aida.md) |
+| Remote-access investigation | [WireGuard — reported recovery](./evidence/wireguard.md) |
+
+For earlier training artifacts, continue to the Foundation Era below. For design work rather than implementation claims, read the [Bridge architecture](./architecture/BRIDGE.md). The [weekly technical logs](./logs/weekly/2026/) remain a separate chronological record.
+
+---
+
 ## Current Direction
 
 MidnightLabs is evolving from isolated classroom labs into a persistent systems environment built around six roles:
@@ -81,11 +98,14 @@ That structure turns individual labs into a record of systems thinking.
 |---|---|---|
 | Foundation networking labs | Journal entries and screenshots | Complete historical series |
 | EnterpriseSim v1 | AD, DNS, DHCP, client onboarding, and PowerShell screenshots | Foundation build documented |
-| Midgar | Documentation package in preparation | Active development |
+| [Midgar](./evidence/midgar.md) | Configuration preservation and scoped observation summary | Historical verification; restore acceptance open |
 | [The Observatory](./infrastructure/observability/) | Sanitized central configuration, source matrix, audit, HA app, rules, and dashboard | Operational baseline documented |
 | [The Bridge](./architecture/BRIDGE.md) | Public architecture, safety boundaries, adapter model, and phased plan | Planned |
+| [Index Prime](./evidence/index.md) | Storage and archive-integrity summary | Historical verification; isolated restore open |
+| [Sentry](./evidence/sentry.md) | Preservation-task verification | Historical manual execution; scheduling and restore open |
+| [WireGuard](./evidence/wireguard.md) | Remote-access fault isolation summary | Reported recovery; acceptance open |
 | Red/blue simulations | Placeholder exercises retained for future development | Planned |
-| AIDA | Security boundaries and architecture under research | Planned |
+| [AIDA](./evidence/aida.md) | Scoped capability qualification and authorization design | Partial qualification; broader acceptance open |
 
 Files under [configs](./configs/) and [incidents](./incidents/) currently include early placeholders. They remain visible as part of the original repository history but should not be interpreted as completed production artifacts.
 
