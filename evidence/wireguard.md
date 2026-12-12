@@ -1,14 +1,21 @@
-# WireGuard — remote-access fault isolation
+# WireGuard — tracing a remote-access problem
 
 **Evidence class:** Historical investigation and reconstruction from a dated weekly technical summary, 2026-11-29 and 2026-12-05.  
-**Status:** Client recovery reported; independent replay and durability acceptance open.
+**Status:** Client recovery was reported. The test still needs to be independently repeated, and persistence needs checking.
 
-A November engineering reconciliation records a VPN and DNS scope review. The December 11 weekly publication candidate reports a later approved client-access test in which a DNS-policy mismatch was isolated and corrected, followed by successful client-side access. It also records a failed configuration cutover and rollback before a corrected change. The weekly summary reports that transcripts were inspected; those underlying transcripts were not independently accessible during this consolidation.
+A November engineering record describes a review of VPN and DNS scope. The December 11 weekly publication draft reports a later approved client-access test that isolated a DNS-policy mismatch. The mismatch was corrected, and the client could access the service. The draft also records a failed configuration change that was rolled back before a corrected change was made.
 
-This is evidence of a reported troubleshooting result, not proof of dependable remote access across networks, devices or reboots. Persistence, alternate client-network behavior and comprehensive negative tests remain unqualified. The earlier investigation must not be treated as fully closed by the later report.
+The weekly summary says the original transcripts were inspected. They weren't available to review independently for this case study, so the reported recovery should not be mistaken for a fresh verification.
 
-## Transferable troubleshooting checklist — planned
+Reboot persistence, behavior on another client network and comprehensive denied-access tests still need checking. The later report doesn't close every part of the November investigation.
 
-Use a disposable or explicitly approved test environment. Record tunnel establishment, authorized address reachability, DNS resolution and application reachability as separate steps. Compare positive controls with expected denials. Confirm that an unrelated working service remains unaffected, record the first failing layer, and escalate or stop if evidence or authority is insufficient. Validate recovery from the same client perspective before closing the incident.
+## How to isolate and verify the problem — planned
 
-No peer configuration, endpoint, route, access policy, identity, namespace or live service relationship is published.
+In a disposable or explicitly approved test environment:
+
+1. Check whether the tunnel connects, then test permitted address reachability, DNS resolution and application access separately.
+2. Compare known-working cases with requests that should be denied. Check that an unrelated working service still works.
+3. Record the first layer where the test fails. If evidence or permission is missing, stop or escalate.
+4. Test recovery from the same client's perspective before closing the incident.
+
+Peer configuration, endpoints, routes, access policies, identities, namespaces and live service relationships stay private.
