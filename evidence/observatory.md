@@ -13,6 +13,16 @@ The operator reported a possible upstream outage. The available records didn't i
 
 There's another important distinction here: the last successful metrics scrape isn't necessarily the last log the system received. The records don't establish whether logs were buffered, replayed or permanently lost, or whether an operator actually received an alert.
 
+## Builder's reflection
+
+*David, reflecting on the investigation in December 2026 (edited from his interview).*
+
+With Thanksgiving approaching, I knew I'd have a hard time relaxing until I fixed it. But the bigger issue was that my lack of documentation was starting to catch up with me.
+
+Once I started building Ansible administration workflows, a lot of blind spots became painfully visible. Those workflows needed to know about startup dependencies, custom collectors and configuration changes. I needed to consolidate that information to avoid rediscovering my own work.
+
+I'm not sure I'd ever consider one of my bigger projects finished. As technology changes, and as my skills and understanding of how systems fit together change, I'm constantly asking myself: Does this do something I'm already doing, but better? While I hate throwing away work, I hate more being married to something that you've outgrown.
+
 ## How to check recovery — planned
 
 1. Save the boot logs, service records and telemetry before intervening, where practical.
